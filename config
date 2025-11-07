@@ -220,7 +220,7 @@ bindsym $mod+r mode "resize"
     bindsym $mod+Shift+$browser exec bash -c 'if [ -z "$(systemctl --user list-units --type=service --no-legend | grep firefox.service)" ]; then systemd-run --user -u firefox.service -p MemoryMax=1G firefox; else firefox; fi'
     bindsym $mod+Shift+t exec alacritty -o font.size=7 -e btop
     bindsym $mod+Shift+n exec alacritty -o font.size=7 -e nvim
-    bindsym $mod+Shift+n exec alacritty -e impala
+    bindsym $mod+Shift+w exec alacritty -e impala
 
 #
 # Status Bar:
