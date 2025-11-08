@@ -8,6 +8,7 @@
 #
 # Logo key. Use Mod1 for Alt.
 set $mod Mod4
+set $alt Mod1
 # Home row direction keys, like vim
 set $left h
 set $down j
@@ -217,10 +218,11 @@ bindsym $mod+r mode "resize"
 
     # Custom
     default_border pixel
-    bindsym $mod+Shift+$browser exec bash -c 'if [ -z "$(systemctl --user list-units --type=service --no-legend | grep firefox.service)" ]; then systemd-run --user -u firefox.service -p MemoryMax=1G firefox; else firefox; fi'
+    bindsym $mod+Shift+$browser exec bash -c 'if [ -z "$(systemctl --user list-units --type=service --no-legend | grep chromium.service)" ]; then systemd-run --user -u chromium.service -p MemoryMax=1G chromium; else chromium; fi'
     bindsym $mod+Shift+t exec alacritty -o font.size=7 -e btop
     bindsym $mod+Shift+n exec alacritty -o font.size=7 -e nvim
     bindsym $mod+Shift+w exec alacritty -e impala
+    bindsym $mod+$alt+l exec swaylock -ei /usr/share/backgrounds/japan-background-digital-art.jpg
 
 #
 # Status Bar:
